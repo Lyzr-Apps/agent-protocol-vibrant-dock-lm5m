@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input"},
+    {"id": "agent_onboarding", "type": "Agent", "label": "Agent Onboarding Agent", "nodeCategory": "agent"},
+    {"id": "trust_policy", "type": "Agent", "label": "Trust Policy Agent", "nodeCategory": "agent"},
+    {"id": "communication_analyst", "type": "Agent", "label": "Communication Analyst Agent", "nodeCategory": "agent"},
+    {"id": "protocol_test", "type": "Agent", "label": "Protocol Test Agent", "nodeCategory": "agent"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "agent_onboarding"},
+    {"source": "input_node", "target": "trust_policy"},
+    {"source": "input_node", "target": "communication_analyst"},
+    {"source": "input_node", "target": "protocol_test"}
+  ]
+}

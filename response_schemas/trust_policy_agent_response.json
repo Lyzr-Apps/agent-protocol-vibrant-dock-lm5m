@@ -1,0 +1,26 @@
+{
+  "agent_name": "Trust Policy Agent",
+  "agent_id": "699a0a45c769218e9f83eb40",
+  "description": "Converts natural language trust and access rules into structured policy documents \u2014 defining which agents can communicate, authentication requirements, data sharing permissions, and rate limits in a machine-readable policy format",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "policy_document": "string",
+    "trust_rules": "string",
+    "auth_requirements": "string",
+    "permissions": "string",
+    "rate_limits": "string",
+    "enforcement_actions": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "policy_document": "sample string",
+    "trust_rules": "sample string",
+    "auth_requirements": "sample string",
+    "permissions": "sample string",
+    "rate_limits": "sample string",
+    "enforcement_actions": "sample string",
+    "summary": "sample string"
+  }
+}

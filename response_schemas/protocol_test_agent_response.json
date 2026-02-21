@@ -1,0 +1,28 @@
+{
+  "agent_name": "Protocol Test Agent",
+  "agent_id": "699a0a456c4c5162bafb2b8b",
+  "description": "Simulates agent-to-agent communication scenarios based on user-defined test configurations \u2014 validates handshake flow, message schema compliance, trust policy enforcement, and interoperability between two agent configurations, returning a detailed compatibility report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "compatibility_score": "string",
+    "step_trace": "string",
+    "handshake_validation": "string",
+    "schema_compliance": "string",
+    "policy_enforcement": "string",
+    "failure_points": "string",
+    "interoperability_assessment": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "compatibility_score": "sample string",
+    "step_trace": "sample string",
+    "handshake_validation": "sample string",
+    "schema_compliance": "sample string",
+    "policy_enforcement": "sample string",
+    "failure_points": "sample string",
+    "interoperability_assessment": "sample string",
+    "summary": "sample string"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "agent_name": "Communication Analyst Agent",
+  "agent_id": "699a0a456c4c5162bafb2b89",
+  "description": "Analyzes agent-to-agent communication logs pasted or described by the user \u2014 identifies failed handshakes, latency patterns, protocol violations, message format mismatches, and provides actionable optimization recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "communication_summary": "string",
+    "anomalies": "string",
+    "latency_analysis": "string",
+    "protocol_violations": "string",
+    "message_format_issues": "string",
+    "optimization_recommendations": "string",
+    "health_score": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "communication_summary": "sample string",
+    "anomalies": "sample string",
+    "latency_analysis": "sample string",
+    "protocol_violations": "sample string",
+    "message_format_issues": "sample string",
+    "optimization_recommendations": "sample string",
+    "health_score": "sample string",
+    "summary": "sample string"
+  }
+}

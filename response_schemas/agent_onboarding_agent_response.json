@@ -1,0 +1,26 @@
+{
+  "agent_name": "Agent Onboarding Agent",
+  "agent_id": "699a0a445c51ba0c6ba1b0cc",
+  "description": "Takes agent metadata (name, organization, capabilities, endpoints) and generates a protocol-compliant agent configuration including DID document, capability manifest, authentication schema, and endpoint declarations following the AgentMesh open standard",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "agent_config": "string",
+    "did_document": "string",
+    "capability_manifest": "string",
+    "auth_schema": "string",
+    "endpoint_declarations": "string",
+    "registration_metadata": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "agent_config": "sample string",
+    "did_document": "sample string",
+    "capability_manifest": "sample string",
+    "auth_schema": "sample string",
+    "endpoint_declarations": "sample string",
+    "registration_metadata": "sample string",
+    "summary": "sample string"
+  }
+}

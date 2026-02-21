@@ -1,0 +1,28 @@
+{
+  "agents": {
+    "agent_onboarding": {
+      "agent_id": "699a0a445c51ba0c6ba1b0cc",
+      "name": "Agent Onboarding Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "trust_policy": {
+      "agent_id": "699a0a45c769218e9f83eb40",
+      "name": "Trust Policy Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "communication_analyst": {
+      "agent_id": "699a0a456c4c5162bafb2b89",
+      "name": "Communication Analyst Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "protocol_test": {
+      "agent_id": "699a0a456c4c5162bafb2b8b",
+      "name": "Protocol Test Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}
